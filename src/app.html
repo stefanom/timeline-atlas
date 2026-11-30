@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Timeline Atlas</title>
+<style>
+/*@@FONTS@@*/
+/*@@LEAFLET_CSS@@*/
+/*@@APP_CSS@@*/
+</style>
+</head>
+<body>
+<div class="app" id="app">
+  <header class="mast">
+    <div class="brand">
+      <h1><a href="#" id="homeLink">Timeline Atlas</a></h1>
+      <p class="span"><span class="sample" id="sampleTag" hidden>Sample data</span><span id="span">Reading your timeline…</span></p>
+    </div>
+    <div class="search" role="search">
+      <label class="sr-only" for="q">Search a city, country or date</label>
+      <input id="q" type="search" autocomplete="off" spellcheck="false" role="combobox" aria-expanded="false" aria-controls="sugg" aria-autocomplete="list"
+             placeholder="When was I in…  try a city, a country, or a date">
+      <div id="sugg" class="sugg" role="listbox" hidden></div>
+    </div>
+    <div class="units" role="group" aria-label="Distance units">
+      <button type="button" data-unit="mi">mi</button><button type="button" data-unit="km">km</button>
+    </div>
+  </header>
+  <aside class="panel" id="panel" aria-live="polite"><p class="loading">Reading your timeline…</p></aside>
+  <section class="stage">
+    <div id="map" aria-label="Map of the places in your timeline"></div>
+    <div class="cal" id="cal">
+      <div class="cal-head">
+        <span class="eyebrow" id="calTitle">Every day on record</span>
+        <span class="cal-legend" id="calLegend"></span>
+        <button type="button" class="linkish" id="calToggle" aria-expanded="true">Hide</button>
+      </div>
+      <div class="cal-body" id="calBody"><canvas id="calCanvas" role="img" aria-label="One row per year, one mark per day, coloured by where you were"></canvas><div class="cal-tip" id="calTip" hidden></div></div>
+    </div>
+  </section>
+</div>
+<script id="blob" type="application/octet-stream">@@DATA@@</script>
+<script>/*@@LEAFLET_JS@@*/</script>
+<script>
+/*@@APP_JS@@*/
+</script>
+</body>
+</html>

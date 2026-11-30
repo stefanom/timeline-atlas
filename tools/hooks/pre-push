@@ -1,0 +1,3 @@
+#!/bin/sh
+# Refuse to push if anything personal is in the repository. Turn on with: git config core.hooksPath tools/hooks
+exec python3 "$(git rev-parse --show-toplevel)/tools/privacy_check.py" --history

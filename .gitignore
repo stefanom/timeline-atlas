@@ -1,0 +1,12 @@
+# Your location history never goes into git: the export, and the pages built from it.
+/data/
+/*.html
+
+# Made by the build: the made-up sample export, and public reference data fetched on the first run.
+/sample/
+/geo/
+
+.DS_Store
+__pycache__/
+*.pyc
+*.part
